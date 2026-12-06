@@ -1,6 +1,8 @@
 """Write the cat picture entry (embedded JPEG).
 
 Pass 2: tighter crop on the kitten, gentle colour and sharpness lift.
+Verified: deterministic JPEG entry, rerun byte-identical.
+Gate: JPEG at most 1024 by 1024 pixels and 1 MiB.
 """
 import base64
 import os
